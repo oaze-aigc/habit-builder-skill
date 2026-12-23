@@ -1,0 +1,15 @@
+name: habit_builder
+version: 0.1.0
+description: 用微习惯+触发器+环境设计帮你养成习惯：把目标缩到不可能失败、绑定已有日常、记录不断链、断了如何重启。不靠意志力硬撑。触发词「帮我养成习惯」。
+author: oaze-aigc
+license: MIT
+language: zh-CN
+triggers:
+  - 帮我养成习惯
+tags:
+  - habit-building
+  - micro-habits
+  - self-improvement
+  - chinese
+  - agent-skill
+  - claude-skill
